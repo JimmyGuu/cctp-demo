@@ -33,9 +33,9 @@ import type { MessageTransmitterV2 } from "../solana/types/message_transmitter";
 
 // Use constants from chains.ts
 export const SOLANA_SRC_DOMAIN_ID =
-  DESTINATION_DOMAINS[SupportedChainId.SOLANA_DEVNET];
+  DESTINATION_DOMAINS[SupportedChainId.SOLANA];
 export const SOLANA_USDC_ADDRESS = CHAIN_IDS_TO_USDC_ADDRESSES[
-  SupportedChainId.SOLANA_DEVNET
+  SupportedChainId.SOLANA
 ] as string;
 
 export interface FindProgramAddressResponse {
